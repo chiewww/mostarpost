@@ -1,4 +1,4 @@
-name: Monitor Mostar Post website
+name: Monitor Mostar Post 
 
 on:
   schedule:
